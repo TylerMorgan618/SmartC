@@ -1,1 +1,1 @@
-# SmartC
+# Smart Contract
